@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Stars Background -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">My Profile</div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero/About -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h1 class="galaxy-title">Jackson</h1>
+                    <h2 class="galaxy-subtitle">Data Scientist, Machine Learning (Entry Level)</h2>
+                    <p class="about-desc">Entry-level Data Scientist with hands-on experience in data analysis, feature engineering, and model evaluation using Python and scikit-learn, focused on solving real-world data problems.</p>
+                    <div class="about-buttons">
+                        <a href="#projects" class="btn btn-primary">Explore Work</a>
+                        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                    </div>
+                </div>
+                <div class="about-orbit">
+                    <div class="profile-orbit">
+                        <div class="profile-card">
+                            <img src="images/profile.jpg" alt="Jackson">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <!-- 🌌 PROJECTS WITH 4 PER CATEGORY + FULL CAROUSEL -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <!-- Filters -->
+            <div class="filter-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All (20+)</button>
+                    <button class="filter-btn" data-filter="data-science">Data Science (4)</button>
+                    <button class="filter-btn" data-filter="game-dev">Game Dev (3)</button>
+                    <button class="filter-btn" data-filter="app-dev">App Dev (4)</button>
+                    <button class="filter-btn" data-filter="others">Others (5)</button>
+                </div>
+                <div class="filter-indicators">
+                    <span class="indicator active" data-filter="all"></span>
+                    <span class="indicator" data-filter="data-science"></span>
+                    <span class="indicator" data-filter="game-dev"></span>
+                    <span class="indicator" data-filter="app-dev"></span>
+                    <span class="indicator" data-filter="others"></span>
+                </div>
+            </div>
+
+            <!-- ORIGINAL CAROUSEL STRUCTURE -->
+            <div class="galaxy-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carouselTrack">
+
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <!-- DATA SCIENCE -->
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <div class="project-card" data-category="data-science" data-tech="Python,TensorFlow,Scikit-learn">
+                            <div class="project-image"><img src="images/ds1.png" alt="House Predictor" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Customer Churn Prediction</h3>
+                                <div class="project-links">
+                                    <a href="https://github.com/Eusford08/TelcoChurnPrediction" target="_blank" class="project-link" rel="noopener">
+                                        <svg viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.058-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.176 2.873.171 3.177.768.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        GitHub
+                                    </a>
+                                </div>
+                                <p>Developed and evaluated multiple machine learning models for telecom customer churn prediction, selecting XGBoost as the best-performing model (Recall: 0.947, ROC-AUC: 0.837, CV: 0.946). The model supports data-driven decision-making for improving customer retention.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="data-science" data-tech="Python,NLP,Streamlit">
+                            <div class="project-image"><img src="images/ds2.png" alt="Feature Analysis" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Heart Attack Risk</h3>
+                                <div class="project-links">
+                                    <a href="https://github.com/Eusford08/HeartAttackRisk" target="_blank" class="project-link" rel="noopener">
+                                        <svg viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.058-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.176 2.873.171 3.177.768.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        GitHub
+                                    </a>
+                                </div>
+                                <p>Machine learning-based heart attack risk prediction using health and lifestyle data, with a Streamlit dashboard and hybrid clustering + classification approach.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="data-science" data-tech="Python,OpenCV,FastAPI">
+                            <div class="project-image"><img src="images/ds3.png" alt="Recommendation System" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>House Price Prediction</h3>
+                                <div class="project-links">
+                                    <a href="https://github.com/Eusford08/HousePricePrediction" target="_blank" class="project-link" rel="noopener">
+                                        <svg viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.058-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.176 2.873.171 3.177.768.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        GitHub
+                                    </a>
+                                </div>
+                                <p>Predicts house prices using machine learning regression models (Linear, Ridge, Lasso, Random Forest), evaluated with RMSE to identify the most accurate approach.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="data-science" data-tech="Python,OpenCV,FastAPI">
+                            <div class="project-image"><img src="images/ds_looker.png" alt="Recommendation System" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>E-Commerce Sales Dashboard</h3>
+                                <div class="project-links">
+                                    <a href="https://lookerstudio.google.com/u/0/reporting/9ea7f514-5ae0-437f-a827-5f87abc0e5d2/page/IuUmF" target="_blank" class="project-link" rel="noopener">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#4285F4" stroke-width="1.5"/><path d="M6 8h6v2H6V8zm0 4h8v2H6v-2zm0 4h5v2H6v-2z" fill="#4285F4"/><path d="M21 5H3c-1.1 0-1.9 .9-1.9 2v12c0 1.1 .9 2 2 2h18c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 14H3V7h18v12z" fill="none" stroke="#4285F4" stroke-width="1.5"/></svg>
+                                        Looker Studio
+                                    </a>
+                                </div>
+                                <p>Interactive sales dashboard in Looker Studio for tracking revenue, product performance, and customer insights with dynamic filters and KPI visualization.</p>
+                            </div>
+                        </div>
+                        <div class="project-card featured" data-category="data-science" data-tech="R,Tableau,PowerBI">
+                            <div class="project-image"><img src="images/ds4.png" alt="Sales Dashboard" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Data Mining</h3>
+                                <div class="project-links">
+                                    <a href="https://journal.uvers.ac.id/index.php/jodens/article/view/43" target="_blank" class="project-link" rel="noopener">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#4285F4" stroke-width="1.5"/><path d="M6 8h6v2H6V8zm0 4h8v2H6v-2zm0 4h5v2H6v-2z" fill="#4285F4"/><path d="M21 5H3c-1.1 0-1.9 .9-1.9 2v12c0 1.1 .9 2 2 2h18c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 14H3V7h18v12z" fill="none" stroke="#4285F4" stroke-width="1.5"/></svg>
+                                        Journal
+                                    </a>
+                                </div>
+                                <p>Text mining project for abbreviation detection and expansion using natural language processing techniques and pattern-based analysis.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="data-science" data-tech="Python,OpenCV,FastAPI">
+                            <div class="project-image"><img src="images/ds5.png" alt="Recommendation System" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Chatbot Groq</h3>
+                                <div class="project-links">
+                                    <a href="https://github.com/Eusford08/AI_With_DataScience" target="_blank" class="project-link" rel="noopener">
+                                        <svg viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.058-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.176 2.873.171 3.177.768.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        GitHub
+                                    </a>
+                                </div>
+                                <p>LLM-powered chatbot using Groq API, deployed with Streamlit, designed to assist with data science tasks including explanations, analysis, and problem-solving.</p>
+                            </div>
+                        </div>
+
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <!-- GAME DEVELOPMENT (4 Projects) -->
+                        <!-- ═══════════════════════════════════════════════ -->
+                         <div class="project-card" data-category="game-dev" data-tech="Unity,C#,Firebase,GoogleAuth">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/game1.png">
+                                    <source src="videos/ColorMatch.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>Color Match</h3>
+                                <p>A 2D hypercasual game where players match ball colors by rotating a ring, enhanced with power-ups triggered by collecting specific balls. Built using Unity 2D, integrated with Google authentication and Firebase for user data management.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="game-dev" data-tech="Unity,C#,Photon,3D">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/game2.png">
+                                    <source src="videos/PartyGame.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>3D Multiplayer</h3>
+                                <p>A 3D multiplayer game supporting up to 6 players in 3v3 team-based matches, where players capture flags and collect points to win. Built using Unity with Photon Engine for real-time networking, and includes AI-controlled players for balanced gameplay.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="game-dev" data-tech="Unity,C#,Photon,3D">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/game3.png">
+                                    <source src="videos/trigomath.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>Simple Education Game</h3>
+                                <p>A simple educational game focused on mathematics, combining interactive explanations with quizzes to reinforce learning and improve problem-solving skills.</p>
+                            </div>
+                        </div>
+
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <!-- APP DEVELOPMENT (4 Projects) -->
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <div class="project-card" data-category="app-dev" data-tech="Kotlin,Jetpack,Room">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/app_attd_system.png">
+                                    <source src="videos/QRAttd.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>Event Attendance System</h3>
+                                <p>Developed an event attendance system utilizing QR code technology to streamline participant registration and enable real-time updates of attendee data. The system enhances operational efficiency, reduces manual errors, and provides accurate attendance tracking for event organizers</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="app-dev" data-tech="Kotlin,Jetpack,Room">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/app_request_system.png">
+                                    <source src="videos/RequestSystem.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>User Request System</h3>
+                                <p>Developed a user request system for Core Banking System (CBS) operations and leave management using C# (.NET) and MySQL. The system enables structured request submission, approval workflows, and real-time status tracking, improving operational efficiency and reducing manual processing.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="app-dev" data-tech="Kotlin,Jetpack,Room">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/app_raffle.png">
+                                    <source src="videos/RaffleSystem.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>Event Raffle System</h3>
+                                <p>Developed an event raffle display system using Unity (C#) to showcase winners during live events, with winner selection conducted externally by the MC. The system focuses on delivering a visually engaging presentation and smooth real-time display.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="app-dev" data-tech="Kotlin,Jetpack,Room">
+                            <div class="project-image">
+                                <video width="100%" height="100%" controls poster="images/app_qrgenerator.png">
+                                    <source src="videos/QRGenerator.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            <div class="project-info">
+                                <h3>QR Code Generator</h3>
+                                <p>Designed and developed a scalable QR code generator application using Java in Android Studio, featuring multi-row input handling and real-time batch QR generation. Enabled instant saving of multiple generated QR codes, significantly improving usability and efficiency for bulk operations.</p>
+                            </div>
+                        </div>
+
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <!-- OTHERS (4 Projects) -->
+                        <!-- ═══════════════════════════════════════════════ -->
+                        <div class="project-card featured" data-category="others" data-tech="Next.js,Tailwind,Vercel">
+                            <div class="project-image"><img src="images/other.png" alt="Server Management" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Server Management</h3>
+                                <p>Manage and maintain servers to ensure system availability, security, and performance, including configuration, monitoring, and proactive issue resolution.</p>
+                            </div>
+                        </div>
+                        <div class="project-card featured" data-category="others" data-tech="Next.js,Tailwind,Vercel">
+                            <div class="project-image"><img src="images/other1.png" alt="Troubleshooting" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Troubleshooting</h3>
+                                <p>Performed systematic analysis and troubleshooting on systems and devices to identify root causes and ensure optimal operational performance.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="others" data-tech="Electron,Node,SQLite">
+                            <div class="project-image"><img src="images/other2.png" alt="Hardware Service" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Hardware Service</h3>
+                                <p>Maintained, repaired, and replaced hardware components to ensure optimal performance, reliability, and compliance with operational standards.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="others" data-tech="SvelteKit,Supabase,Tauri">
+                            <div class="project-image"><img src="images/other3.png" alt="Design Graphic" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Design (Event & Poster)</h3>
+                                <p>Managed social media accounts by developing content strategies, scheduling publications, and analyzing performance metrics to enhance engagement and brand communication effectiveness.</p>
+                            </div>
+                        </div>
+                        <div class="project-card" data-category="others" data-tech="Rust,WASM,WebGPU">
+                            <div class="project-image"><img src="images/other4.png" alt="Social Media Management" loading="lazy"></div>
+                            <div class="project-info">
+                                <h3>Social Media Management</h3>
+                                <p>Managed social media accounts by developing content strategies, scheduling publications, and analyzing performance metrics to enhance engagement and brand communication effectiveness.</p>
+                            </div>
+                        </div>
+
+                        <!-- LOOP DUPLICATES (20 more identical cards for seamless infinite scroll) -->
+                        <!-- Copy ALL 20 projects above TWICE more here -->
+
+                    </div>
+                </div>
+                
+                <!-- ALL ORIGINAL BUTTONS + EFFECTS PRESERVED -->
+                <div class="carousel-nav">
+                    <button class="nav-btn prev" id="prevBtn" aria-label="Previous">←</button>
+                    <button class="nav-btn next" id="nextBtn" aria-label="Next">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Tech Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Data Science & Machine Learning:</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">EDA</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Statistical Analysis</span>
+                        <span class="skill-tag">Predictive Modeling</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Data Preprocessing</span>
+                        <span class="skill-tag">Feature Engineering</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                        <span class="skill-tag">Model Deployment (Streamlit)</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Game & App Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">.NET</span>
+                        <span class="skill-tag">Unity</span>
+                        <span class="skill-tag">Game Mechanics</span>
+                        <span class="skill-tag">API Development</span>
+                        <span class="skill-tag">Application Development</span>
+                        <span class="skill-tag">Debugging</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Others</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Troubleshooting</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Analytical Thinking</span>
+                        <span class="skill-tag">System Analysis</span>
+                        <span class="skill-tag">Poster Design</span>
+                        <span class="skill-tag">UI/UX Basics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">Certificates</h2>
+            <div class="cert-marquee">
+                <div class="cert-track" id="certTrack">
+                    <!-- 3 Unique Certificates (no duplication) -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert1.png" alt="Google Data Analytics Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Data Science Bootcamp (Digital Skola)</h4>
+                        <span class="cert-date">2026</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert2.png" alt="IBM Machine Learning Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Data Science & Machine Learning Bootcamp (Udemy)</h4>
+                        <span class="cert-date">2026</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert3.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>LLM-Based Tools & Integration (Hacktiv8)</h4>
+                        <span class="cert-date">2026</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert12.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Audit ISO 27001:2022 ISMS (Skypro)</h4>
+                        <span class="cert-date">2023</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert4.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Introduction to Python Programming (CloudSwyft)</h4>
+                        <span class="cert-date">2021</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert5.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Transact SQL (CloudSwyft)</h4>
+                        <span class="cert-date">2021</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert6.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Introduction to Data Science (CloudSwyft)</h4>
+                        <span class="cert-date">2021</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert7.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Essential Math for Machine Learning (CloudSwyft)</h4>
+                        <span class="cert-date">2021</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert8.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Virtual IT Fest Speaker (UVERS)</h4>
+                        <span class="cert-date">2022</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert9.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Java Programming (Dicoding)</h4>
+                        <span class="cert-date">2023</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert10.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Game Jam Batam (UVERS)</h4>
+                        <span class="cert-date">2023</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="images/certificates/cert11.png" alt="Python Data Science Certificate" loading="eager" width="64" height="64" onerror="this.style.display='none';this.parentElement.innerHTML='<span>📜 Cert</span>'">
+                        </div>
+                        <h4>Game Jam Plus (IGGI)</h4>
+                        <span class="cert-date">2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ultra Minimal Modern Footer -->
+    <footer id="contact" class="modern-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <a class="footer-link">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 6L12 11L4 6V6H20V6ZM20 18H4V8L12 13L20 8V18Z" fill="currentColor"/>
+                        </svg>
+                        Jacksonlee850@gmail.com
+                    </a>
+                    <a class="footer-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <!-- Simple Phone Outline -->
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <!-- Phone Screen Notch/Status Bar -->
+                            <rect x="4" y="4" width="16" height="12" rx="1"/>
+                            <!-- Home Indicator -->
+                            <circle cx="12" cy="19" r="1.2"/>
+                        </svg>
+                        +62 812-2357-7733
+                    </a>
+                </div>
+                <div class="footer-right">
+                    <a href="https://github.com/Eusford08" target="_blank" class="social-btn github" rel="noopener" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <!-- Official GitHub Octocat Logo -->
+                            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.295-1.56 3.3-1.23 3.3-1.23.645 1.653.24 2.873.12 3.176.77.84 1.235 1.911 1.235 3.22 0 4.609-2.804 5.624-5.479 5.921.43.372.823 1.101.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jackson-lee-894836225/" target="_blank" class="social-btn linkedin" rel="noopener" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <!-- Official LinkedIn Logo -->
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0 4.124 2.062 2.062 0 1 1 0-4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
